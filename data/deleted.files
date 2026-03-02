@@ -2,6 +2,28 @@
 # but were removed later. An up to date DokuWiki should not have any of
 # the files installed
 
+# removed on 2026-03-02
+_cs/DokuWiki/Sniffs/Functions/OpeningFunctionBraceSniff.php
+_cs/DokuWiki/Sniffs/NamingConventions/ConstructorNameSniff.php
+_cs/DokuWiki/Sniffs/PHP/DeprecatedFunctionsSniff.php
+_cs/DokuWiki/Sniffs/PHP/DiscouragedFunctionsSniff.php
+_cs/DokuWiki/Sniffs/WhiteSpace/ScopeIndentSniff.php
+_cs/DokuWiki/ruleset.xml
+_cs/README
+inc/FeedParser.php
+inc/lang/ku/admin.txt
+inc/lang/ku/denied.txt
+inc/lang/ku/editrev.txt
+inc/lang/ku/locked.txt
+inc/lang/ku/login.txt
+inc/lang/ku/mailtext.txt
+inc/lang/ku/norev.txt
+inc/lang/ku/password.txt
+inc/lang/ku/read.txt
+inc/lang/ku/register.txt
+inc/lang/ku/revisions.txt
+inc/lang/ku/showrev.txt
+
 # removed on 2024-12-09
 lib/plugins/extension/_test/extension.test.php
 lib/plugins/extension/all.less
